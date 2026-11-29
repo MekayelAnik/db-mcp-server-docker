@@ -88,7 +88,7 @@ jobs:
 
       # Cache apt packages across runs (~15-25s saved per smoke job)
       - name: Install client tools (apt-cached)
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: postgresql-client jq curl
           version: 1.0
